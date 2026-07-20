@@ -1,6 +1,6 @@
-# Unblock Converted Keywords — Google Ads Negative Keyword Recovery Scripts
+# Google Ads Cleanup Scripts — Negative Keywords, Blocked Search Terms & Placement Exclusions
 
-**Free Google Ads Scripts that find and remove negative keywords blocking your converting search terms — across account-level, campaign-level (including Performance Max), ad group-level, and shared negative keyword lists.**
+**Free open-source Google Ads Scripts that recover blocked converting search terms, remove negative keyword conflicts, and automatically exclude brand-misaligned placements — across account, campaign (including Performance Max), ad group, and shared list levels.**
 
 Built by [John Williams](https://www.linkedin.com/in/johnwilliamsseo/), founder of [AHMEEGO™](https://ahmeego.com) / [It All Started With A Idea LLC](https://itallstartedwithaidea.com) — 15+ years of enterprise paid media, $350M+ in managed ad spend, creator of [Buddy the Google Ads AI Agent](https://googleadsagent.ai).
 
@@ -14,29 +14,30 @@ Built by [John Williams](https://www.linkedin.com/in/johnwilliamsseo/), founder 
 | **[Blocked Search Term Recovery Script](Blocked-Search-Term-Recovery)** | The flagship script — audits negatives against real conversion history |
 | **[Negative Keyword Conflict Cleaner](Negative-Keyword-Conflict-Cleaner)** | Classic keyword-vs-negative conflict detection and removal |
 | **[MCC Version](MCC-Version)** | Run the conflict cleaner across up to 50 accounts in a manager account |
+| **[Negative Placement Guardian](Negative-Placement-Guardian)** | Weekly automated placement exclusions for Display, YouTube & PMax |
+| **[Customizing for Your Vertical](Customizing-For-Your-Vertical)** | Retune the placement blocklist for any industry — with Claude or manually |
 | **[Troubleshooting](Troubleshooting)** | Real errors and fixes: `AdsApp.negativeKeywords is not a function`, `QueryError.UNRECOGNIZED_FIELD`, and more |
 | **[FAQ](FAQ)** | How negative keyword matching actually works, close variants, PMax exclusions |
 
-## Why Negative Keywords Block Converting Search Terms
+## The Toolkit
 
-Google Ads keywords match search queries **loosely** — close variants, plurals, misspellings, reordered words. Negative keywords match **literally** — no close variants at all.
+**Negative keyword recovery** — Google Ads keywords match queries loosely (close variants) while negative keywords match literally. That asymmetry lets negatives silently block converting search terms without ever conflicting with a keyword. The [Recovery script](Blocked-Search-Term-Recovery) audits negatives against real search term performance and unblocks the converters; the [Conflict Cleaner](Negative-Keyword-Conflict-Cleaner) handles literal keyword conflicts at every level, single account or [across an MCC](MCC-Version).
 
-This asymmetry creates an invisible failure mode: a negative can block a high-converting query without ever conflicting with a single keyword in your account. Standard conflict checkers (including Google's own negative keyword conflicts script) compare negatives against *keyword text*, so they miss these entirely.
-
-These scripts compare negatives against **actual search term performance history** instead — surfacing every negative that is suppressing terms with real impressions, clicks, and conversions, ranked by how much value each one is blocking.
-
-## The Three Scripts
-
-1. **Blocked Search Term Recovery** (`blocked_search_term_recovery.js`) — the one most accounts need. Finds negatives blocking converting queries and removes them. Full Performance Max campaign coverage via GAQL.
-2. **Negative Keyword Conflict Cleaner — CID** (`cid_negative_conflict_cleaner.js`) — finds negatives that literally block your positive keywords, single account.
-3. **Negative Keyword Conflict Cleaner — MCC** (`mcc_negative_conflict_cleaner.js`) — same logic parallelized across a manager account.
+**Placement hygiene** — Display and Performance Max campaigns bleed budget into kids' apps, mobile games, and junk inventory by default. The [Placement Guardian](Negative-Placement-Guardian) runs weekly, excluding misaligned placements by pattern and by performance — routing exclusions to campaign level for Display/Video and account level for PMax (the only level PMax respects). Ships tuned for a beauty brand; [retune it for any vertical](Customizing-For-Your-Vertical) in minutes.
 
 ## Community & More Tools
 
 - **Reddit:** [r/ppc_](https://www.reddit.com/r/ppc_/) — share results, ask questions, request features
-- **AHMEEGO™ ecosystem:** [ahmeego.com](https://ahmeego.com) — Buddy (Google Ads AI agent), free Google Ads auditor, MCP server, 77-skill open-source agent repo
+- **AHMEEGO™ ecosystem:** [ahmeego.com](https://ahmeego.com) — Buddy (Google Ads AI agent for [web, iOS & Android](https://googleadsagent.ai)), free Google Ads auditor, google-ads-mcp server, 77-skill open-source agent repo
 - **Follow the build:** [LinkedIn](https://www.linkedin.com/in/johnwilliamsseo/) · [Substack](https://ahmeego.substack.com)
+
+## About It All Started With A Idea LLC
+
+**It All Started With A Idea LLC (AHMEEGO™)**
+Performance marketing studio & AI advertising tools
+Queen Creek, Arizona, United States
+Web: [itallstartedwithaidea.com](https://itallstartedwithaidea.com) · [ahmeego.com](https://ahmeego.com) · [googleadsagent.ai](https://googleadsagent.ai)
 
 ---
 
-*Tags: google ads scripts, negative keyword conflicts, unblock converted keywords, blocked search terms, negative keyword audit, performance max negative keywords, google ads automation, PPC scripts, GAQL, AHMEEGO, It All Started With A Idea, r/ppc_*
+*Tags: google ads scripts, negative keyword conflicts, unblock converted keywords, blocked search terms, negative placement exclusions, placement exclusion script, brand safety google ads, performance max placement exclusions, display network cleanup, google ads automation, PPC scripts, GAQL, AHMEEGO, Buddy Google Ads AI agent, It All Started With A Idea, Queen Creek Arizona, r/ppc_*
