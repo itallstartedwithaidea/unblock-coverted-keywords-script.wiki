@@ -39,7 +39,7 @@ Display and Performance Max bleeding budget into kids' apps and junk placements?
 
 - **Reddit:** [r/ppc_](https://www.reddit.com/r/ppc_/) — share results, ask questions, request features
 - **AHMEEGO™ ecosystem:** [ahmeego.com](https://ahmeego.com) — Buddy (Google Ads AI agent), free Google Ads auditor, MCP server, 77-skill open-source agent repo
-- **Follow the build:** [LinkedIn](https://www.linkedin.com/in/johnwilliamsseo/) · [Substack](https://ahmeego.substack.com)
+- **Follow the build:** [LinkedIn](https://www.linkedin.com/in/johnwilliamsseo/)
 
 ---
 
